@@ -6,4 +6,3 @@ tenho 19 anos, sou programador **júnior** e to cursando Análise e Desenvolvime
 
  sou mod de algumas comunidades e curto fazer bots e automações no geral.
 
-# tchau 🐈
